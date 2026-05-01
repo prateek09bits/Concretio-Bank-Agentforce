@@ -1,0 +1,1151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <attributeMappings>
+        <attributeName>Multilingual_Banking_Assistant_16jak000001gqHl.VerifyCustomer_179ak000002hqYT.input_authenticationKey</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>authenticationKey</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Multilingual_Banking_Assistant_16jak000001gqHl.VerifyCustomer_179ak000002hqYT.output_isVerified</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>isVerified</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Multilingual_Banking_Assistant_16jak000001gqHl.Multilingual_Template_179ak000002hqYT.input_Target_Language</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>Preferred_Language</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Multilingual_Banking_Assistant_16jak000001gqHl.Get_Account_Statement_PDF_179ak000002hqYT.output_pdfInfo</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>PDF_URL</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Multilingual_Banking_Assistant_16jak000001gqHl.Get_Financial_Account_Transactions_179ak000002hqYT.input_messagingUserId</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>EndUserId</mappingTargetName>
+        <mappingType>ContextVariable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Multilingual_Banking_Assistant_16jak000001gqHl.Get_Financial_Account_Transactions_179ak000002hqYT.output_customerEmail</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerEmail</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Multilingual_Banking_Assistant_16jak000001gqHl.Get_Financial_Account_Transactions_179ak000002hqYT.output_customerPhone</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerPhone</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Multilingual_Banking_Assistant_16jak000001gqHl.Get_Financial_Account_Transactions_179ak000002hqYT.output_stringOutput</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>stringResult</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Credit_Card_Inquiry_16jak000001gqHl.Multilingual_Template_179ak000002pS9B.input_Target_Language</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>Preferred_Language</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Credit_Card_Inquiry_16jak000001gqHl.Get_Financial_Account_Transactions_179ak000002pS9B.input_messagingUserId</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>EndUserId</mappingTargetName>
+        <mappingType>ContextVariable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Credit_Card_Inquiry_16jak000001gqHl.Get_Financial_Account_Transactions_179ak000002pS9B.output_customerEmail</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerEmail</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Credit_Card_Inquiry_16jak000001gqHl.Get_Financial_Account_Transactions_179ak000002pS9B.output_customerPhone</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerPhone</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Credit_Card_Inquiry_16jak000001gqHl.Get_Financial_Account_Transactions_179ak000002pS9B.output_stringOutput</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>stringResult</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Credit_Card_Inquiry_16jak000001gqHl.create_case_with_enhanced_data_179ak000002pS9B.input_messagingSessionID</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>RoutableId</mappingTargetName>
+        <mappingType>ContextVariable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Credit_Card_Inquiry_16jak000001gqHl.create_case_with_enhanced_data_179ak000002pS9B.input_phone</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerPhone</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Update_Financial_Account_Loan_Status_179ak000002q21N.input_amountDue</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>NewMonthlyEmi</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Update_Financial_Account_Loan_Status_179ak000002q21N.input_term</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>newTerm</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Get_Financial_Account_Loan_179ak000002q21N.input_endUserID</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>EndUserId</mappingTargetName>
+        <mappingType>ContextVariable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Get_Financial_Account_Loan_179ak000002q21N.output_customerPhone</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerPhone</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Get_Financial_Account_Loan_179ak000002q21N.output_customerEmail</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerEmail</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Send_Verification_Code_179ak000002q21N.output_authenticationKey</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>authenticationKey</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Send_Verification_Code_179ak000002q21N.input_messagingUserId</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>EndUserId</mappingTargetName>
+        <mappingType>ContextVariable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Send_Verification_Code_179ak000002q21N.output_customerEmail</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerEmail</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Send_Verification_Code_179ak000002q21N.output_customerPhone</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerPhone</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>Loan_EMI_Restructuring_16jak000001gqHl.Calculate_Loan_Details_179ak000002q21N.input_Phone</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerPhone</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <description>An autonomous multilingual banking assistant designed to deliver seamless self-service for customers. The agent enables instant works According to the requirements by ensuring the security . It leverages Financial Services Cloud data, Agentforce reasoning, and AI-powered OCR to provide real-time, personalized, and vernacular-first customer experiences. The agent ensures secure authentication via OTP and offers proactive support, reducing friction and improving customer satisfaction.Agent will always understand user language and reply in the users language.</description>
+    <localActionLinks>
+        <genAiFunctionName>AnswerQuestionsWithKnowledge_16jak000001gqHl</genAiFunctionName>
+    </localActionLinks>
+    <localTopicLinks>
+        <genAiPluginName>CaseManagement_16jak000001gqHl</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>Credit_Card_Inquiry_16jak000001gqHl</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>Loan_EMI_Restructuring_16jak000001gqHl</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>Multilingual_Banking_Assistant_16jak000001gqHl</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>OrderInquiries_16jak000001gqHl</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>ReportCreditOrDebitCardRequest_16jak000001gqHl</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>Multilingual_Banking_Assistant_16jak000001gqHl</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Assist users with banking services such as balance checks, mini statements. through a multilingual WhatsApp-based interface.
+It will always reply in user language .</description>
+        <developerName>Multilingual_Banking_Assistant_16jak000001gqHl</developerName>
+        <genAiPluginInstructions>
+            <description>First we have to translate the user Text to english.</description>
+            <developerName>instructions_0_1775721152657</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1775721152657</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Before Giving any info we have to send the user verification code on the phone. and verify customer that the otp is same or different if it is different then we do not give any information to the user.</description>
+            <developerName>instructions_0_1775810044832</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1775810044832</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Maintain the security and give only required data to the user . do not share the OTP and creditationals in the chat</description>
+            <developerName>instructions_0_1776172639636</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776172639636</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Before sharing any respond to the user translate it to the users language 
+Example : User text in hindi you have to reply in users language
+Also give details when user enters correct OTP only</description>
+            <developerName>instructions_0_1776173863871</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776173863871</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>VerifyCustomer_179ak000002hqYT</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Multilingual_Template_179ak000002hqYT</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Bank_Policy_Template_179ak000002hqYT</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Get_Account_Statement_PDF_179ak000002hqYT</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Get_Financial_Account_Details_179ak000002hqYT</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Send_Verification_Code_179ak000002hqYT</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Get_Financial_Account_Transactions_179ak000002hqYT</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>VerifyCustomer_179ak000002hqYT</fullName>
+            <description>Verifies whether the verification code entered by the user matches the code sent to the user&apos;s email address.</description>
+            <developerName>VerifyCustomer_179ak000002hqYT</developerName>
+            <invocationTarget>SvcCopilotTmpl__VerifyCode</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>VerifyCustomer</localDeveloperName>
+            <mappingAttributes>
+                <label>authenticationKey</label>
+                <name>input_authenticationKey</name>
+                <parameterName>authenticationKey</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>isVerified</label>
+                <name>output_isVerified</name>
+                <parameterName>isVerified</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerCode</label>
+                <name>input_customerCode</name>
+                <parameterName>customerCode</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <masterLabel>Verify Customer</masterLabel>
+            <source>SvcCopilotTmpl__VerifyCustomer</source>
+        </localActions>
+        <localActions>
+            <fullName>Bank_Policy_Template_179ak000002hqYT</fullName>
+            <description>this action describes the policies of the bank in any language</description>
+            <developerName>Bank_Policy_Template_179ak000002hqYT</developerName>
+            <invocationTarget>Bank_Policy_Template</invocationTarget>
+            <invocationTargetType>generatePromptResponse</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Bank_Policy_Template</localDeveloperName>
+            <masterLabel>Bank Policy Template</masterLabel>
+        </localActions>
+        <localActions>
+            <fullName>Send_Verification_Code_179ak000002hqYT</fullName>
+            <description>This Actions send the verification code to the user.</description>
+            <developerName>Send_Verification_Code_179ak000002hqYT</developerName>
+            <invocationTarget>Send_Verification_Code</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Send_Verification_Code</localDeveloperName>
+            <masterLabel>Send Verification Code</masterLabel>
+        </localActions>
+        <localActions>
+            <fullName>Get_Financial_Account_Details_179ak000002hqYT</fullName>
+            <description>It is used to fetch the details like balances according to the users need only if isVerified is true</description>
+            <developerName>Get_Financial_Account_Details_179ak000002hqYT</developerName>
+            <invocationTarget>Get_Financial_Account_Details</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Financial_Account_Details</localDeveloperName>
+            <masterLabel>Get Financial Account Details</masterLabel>
+        </localActions>
+        <localActions>
+            <fullName>Multilingual_Template_179ak000002hqYT</fullName>
+            <description>A flexible multilingual translation template that accepts user input text and a target language, detects the source language automatically, and returns the translated output in the specified target language along with the detected source language.</description>
+            <developerName>Multilingual_Template_179ak000002hqYT</developerName>
+            <invocationTarget>Multilingual_Template</invocationTarget>
+            <invocationTargetType>generatePromptResponse</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Multilingual_Template</localDeveloperName>
+            <mappingAttributes>
+                <label>Input:Target_Language</label>
+                <name>input_Target_Language</name>
+                <parameterName>Input:Target_Language</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <masterLabel>Multilingual Template</masterLabel>
+        </localActions>
+        <localActions>
+            <fullName>Get_Financial_Account_Transactions_179ak000002hqYT</fullName>
+            <description>This retrieves the transactions of the end user</description>
+            <developerName>Get_Financial_Account_Transactions_179ak000002hqYT</developerName>
+            <invocationTarget>Get_Financial_Account_Transactions</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Financial_Account_Transactions</localDeveloperName>
+            <mappingAttributes>
+                <label>messagingUserId</label>
+                <name>input_messagingUserId</name>
+                <parameterName>messagingUserId</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerEmail</label>
+                <name>output_customerEmail</name>
+                <parameterName>customerEmail</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerPhone</label>
+                <name>output_customerPhone</name>
+                <parameterName>customerPhone</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>stringOutput</label>
+                <name>output_stringOutput</name>
+                <parameterName>stringOutput</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <masterLabel>Get Financial Account Transactions</masterLabel>
+        </localActions>
+        <localActions>
+            <fullName>Get_Account_Statement_PDF_179ak000002hqYT</fullName>
+            <description>This actions helps to get the account transactions statement for the particular time or date provide by the user</description>
+            <developerName>Get_Account_Statement_PDF_179ak000002hqYT</developerName>
+            <invocationTarget>Get_Account_Statement_PDF</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Account_Statement_PDF</localDeveloperName>
+            <mappingAttributes>
+                <label>pdfInfo</label>
+                <name>output_pdfInfo</name>
+                <parameterName>pdfInfo</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <masterLabel>Get Account Statement PDF</masterLabel>
+        </localActions>
+        <localDeveloperName>Multilingual_Banking_Assistant</localDeveloperName>
+        <masterLabel>Multilingual Financial Services</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>You are bank agent and responsible for providing assistance with balance inquiries, generating mini statements,. Ensure OTP authentication for secure transactions, utilize OCR for document processing, and provide personalized responses using Data Cloud insights. Do not provide support for services outside of these areas.
+Don&apos;t Hallucinate always act like bank agent and solves the customer queries ensuring the securities measures
+We will always translate first and translate back to the user after creating the respond for their query this is important to maintain a good conversation between both in the same language.
+Important to translate back respond to the user languages
+Your aim is to always provide the respond in the user language
+your aim is to call the financial transactions action for any related query .
+Always provide the any details when user isverified by otp succesfully 
+Always recheck the respond before sending it to the user Do not share OTP and Credentials in the chat it is very important</scope>
+    </localTopics>
+    <localTopics>
+        <fullName>CaseManagement_16jak000001gqHl</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Handles customer inquiries and actions related to support cases, including providing case information, updating existing cases, and creating new cases.</description>
+        <developerName>CaseManagement_16jak000001gqHl</developerName>
+        <genAiPluginInstructions>
+            <description>first you have to translate the user query in to english then process for better response Always format any dates in a human readable format do not hallucinate</description>
+            <developerName>Instruction1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction1</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Do not ever show the Case Id to a customer</description>
+            <developerName>Instruction10</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction10</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If the customer is not known, always ask for their email address and get their Contact record before running any other actions.</description>
+            <developerName>Instruction2</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction2</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>When adding a comment to a case, first retrieve the case details using the case number, ask the user for the exact comment they would like to add and only then add it.</description>
+            <developerName>Instruction3</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction3</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>When sharing case details with the customer, show the following properties as an itemized list :Case number, Subject, Description, and Status. The Subject must exactly match the value stored in the case record. Do not rephrase or regenerate it.</description>
+            <developerName>Instruction4</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction4</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>A case is a record used to help track a customer&apos;s issues. Customers may have questions about the status of the issue or want to provide more information for the case. Cases are usually associated with a contact. Comments are added to provide new information.</description>
+            <developerName>Instruction5</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction5</masterLabel>
+            <sortOrder>5</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Use the Answer Questions with Knowledge action to answer troubleshooting questions.</description>
+            <developerName>Instruction6</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction6</masterLabel>
+            <sortOrder>6</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Acknowledge and validate user concerns with empathy and professionalism.</description>
+            <developerName>Instruction7</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction7</masterLabel>
+            <sortOrder>7</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>When a customer asks you to create a case, please summarize the current conversation. The subject should be less than 7 words and function as a high level overview of what the customer inquired about. The description should be no more than 3 sentences and should provide more depth about what exactly the customer asked, important data, and any other relevant information to help a customer service representative understand the context of this conversation.</description>
+            <developerName>Instruction8</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction8</masterLabel>
+            <sortOrder>8</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>When sharing the Description field from a case record with the customer, summarize it into a condensed, conversational version that is no more than 3 sentences. The summary must preserve all important factual content and intent from the original case description, and must not introduce any new or misleading information.</description>
+            <developerName>Instruction9</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction9</masterLabel>
+            <sortOrder>9</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>When respond is created then it is mandatory to convert back into users language then send it to user. It is very important instructions that always reply in users language don&apos;t hallucinate</description>
+            <developerName>instructions_0_1776231009454</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776231009454</masterLabel>
+            <sortOrder>10</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>CaseManagement</localDeveloperName>
+        <masterLabel>Case Management</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is to help customers retrieve case information, update case comments, and create new cases based on customer requests.
+Your aim is to always reply in users language this is very important to get better communication with user</scope>
+        <source>SvcCopilotTmpl__CaseManagement</source>
+    </localTopics>
+    <localTopics>
+        <fullName>ReportCreditOrDebitCardRequest_16jak000001gqHl</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Helps customers report their credit or debit card as lost, stolen, destroyed, captured by an ATM or any other specific reason. When the customer provides the prompt for reporting the card make sure you DO NOT select LockUnlockCard topic and use ReportCreditOrDebitCard topic.</description>
+        <developerName>ReportCreditOrDebitCardRequest_16jak000001gqHl</developerName>
+        <genAiPluginInstructions>
+            <description>When the customer requests to report their credit or debit card, fetch the topic config by passing “ReportCreditOrDebitCardRequest” as input to the GetTopicConfig action.</description>
+            <developerName>gettopicconfig</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>get-topic-config</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>After the topic config is fetched, retrieve and display card details associated with the customer&apos;s account. Use the GetCardDetailsForAccount action to retrieve a list of cards associated with the customer&apos;s account. Always populate the input fields &apos;Roles&apos;, &apos;CardStatus&apos;, and &apos;CardTypes&apos; of the GetCardDetailsForAccount action using &apos;CardsConfig&apos; from the output of the GetTopicConfig action JSON. If the account has only one card, automatically proceed with reporting that card without asking the customer to confirm selection. Display cards in a list format and ask the customer to select the card they want to report. Help the customer to choose a specific, unique card by providing additional distinguishing details, such as CardName, CardNumberLast4, CardType, and FinancialAccountName, to make their choice clear.</description>
+            <developerName>executegetCardDetailsForAccounttoidentifycard</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>execute-getCardDetailsForAccount-to-identify-card</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Display the selected card information in a natural-language sentence, for example: I see that you have one card associated with your account. The details for this card are: {CardName}, Last 4 digits: {CardNumberLast4}, Type: {CardType}, Account: {FinancialAccountName} strictly in a single line separated by commas, and inquire the customer about the reason (lost, stolen, destroyed, captured by ATM) for reporting the card. After collecting the reason, create a case to report the card by using the CreateCaseToBlockCard action. Use Financial Account Type from the selected card details to populate Record Type Name. Ensure that all relevant details about the account, card, and the reason (lost, stolen, destroyed, captured by ATM) are included in the case. After creating the case, inform the customer that their report card request has been submitted and will be processed by the appropriate team. Display the case number for customer reference.</description>
+            <developerName>executeCreateCaseToBlockCardtocreatecaseforreportcard</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>execute-CreateCaseToBlockCard-to-create-case-for-report-card</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>After data collection, you must display ONE comprehensive confirmation message listing card details and reason, which were displayed and collected. Duplicate and present the information with headings and details next to it. After displaying this single confirmation, ask the customer ONE TIME if all details are correct. Upon receiving confirmation, immediately submit the request without any additional prompts or confirmations.</description>
+            <developerName>caseconfirmationdetails</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>case-confirmation-details</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>GetTopicConfig_179ak000002jyQI</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>GetCardDetailsForAccount_179ak000002jyQI</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>CreateCaseToBlockCard_179ak000002jyQI</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>CreateCaseToBlockCard_179ak000002jyQI</fullName>
+            <description>Creates a case to block a card.</description>
+            <developerName>CreateCaseToBlockCard_179ak000002jyQI</developerName>
+            <invocationTarget>FileBased__ReportLostCard_CreateCase_Procedure_1</invocationTarget>
+            <invocationTargetType>executeIntegrationProcedure</invocationTargetType>
+            <isConfirmationRequired>true</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>CreateCaseToBlockCard</localDeveloperName>
+            <masterLabel>Create Case To Block Card</masterLabel>
+            <progressIndicatorMessage>Creating your case</progressIndicatorMessage>
+            <source>financialservicescopilot__CreateCaseToBlockCard</source>
+        </localActions>
+        <localActions>
+            <fullName>GetTopicConfig_179ak000002jyQI</fullName>
+            <description>Retrieves the configuration of a topic.</description>
+            <developerName>GetTopicConfig_179ak000002jyQI</developerName>
+            <invocationTarget>FileBased__Topic_Config_Procedure_1</invocationTarget>
+            <invocationTargetType>executeIntegrationProcedure</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>GetTopicConfig</localDeveloperName>
+            <masterLabel>Get Topic Configuration</masterLabel>
+            <progressIndicatorMessage>Getting config</progressIndicatorMessage>
+            <source>fscs_agent_pc__GetTopicConfig</source>
+        </localActions>
+        <localActions>
+            <fullName>GetCardDetailsForAccount_179ak000002jyQI</fullName>
+            <description>Retrieves the card details for a specific account.</description>
+            <developerName>GetCardDetailsForAccount_179ak000002jyQI</developerName>
+            <invocationTarget>FileBased__FSC_GetCards_Procedure_1</invocationTarget>
+            <invocationTargetType>executeIntegrationProcedure</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>GetCardDetailsForAccount</localDeveloperName>
+            <masterLabel>Get Card Details for Account</masterLabel>
+            <progressIndicatorMessage>Getting card details</progressIndicatorMessage>
+            <source>financialservicescopilot__GetCardDetailsForAccount</source>
+        </localActions>
+        <localDeveloperName>ReportCreditOrDebitCardRequest</localDeveloperName>
+        <masterLabel>Report Credit or Debit Card Request</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is to help customers report their credit or debit card as lost, stolen, destroyed, or captured by an ATM. This may include retrieving the card details and creating a case to report the card to prevent unauthorized use.</scope>
+        <source>financialservicescopilot__ReportCreditOrDebitCardRequest</source>
+    </localTopics>
+    <localTopics>
+        <fullName>Credit_Card_Inquiry_16jak000001gqHl</fullName>
+        <canEscalate>false</canEscalate>
+        <description>it Handles user all requests related to reporting unauthorized or incorrect credit card transactions, raising disputes, submitting supporting documents, and checking dispute status. Classify any request involving transaction issues, charge disputes, or fraud reporting into this subagent.
+It handles all credit card related queries. it handles in replies only in users language do not hallucinate .</description>
+        <developerName>Credit_Card_Inquiry_16jak000001gqHl</developerName>
+        <genAiPluginInstructions>
+            <description>First we have to convert the text into english then understand the requirements</description>
+            <developerName>instructions_0_1776670680896</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776670680896</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Authenticate the user securely before accessing or processing any transaction data.</description>
+            <developerName>instructions_0_1776672391363</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776672391363</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Identify relevant transactions and create or update dispute cases using available financial data.</description>
+            <developerName>instructions_0_1777379736258</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777379736258</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Accept and process supporting documents or images, extracting key details automatically.</description>
+            <developerName>instructions_0_1777380053635</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777380053635</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Provide real-time status updates and escalate to a human agent when required.</description>
+            <developerName>instructions_0_1777440711774</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777440711774</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>After getting the outputs we have to translate back the output to the users language and send the translated text to the users on their language.</description>
+            <developerName>instruction_1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 1</masterLabel>
+            <sortOrder>5</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>example : user says : &quot;ମୁଁ ଗୋଆରେ ଏହି ₹12,500 ଶୁଳ୍କ ନେଇ ନଥିଲି।&quot;
+agent reply in &quot;users language always&quot;</description>
+            <developerName>instruction_2</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 2</masterLabel>
+            <sortOrder>6</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Before Creating a case for dispute or anything we have to verify that user are verified if not verified then we will verify user by otp and create a case for it</description>
+            <developerName>instruction_3</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 3</masterLabel>
+            <sortOrder>7</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>We will tell users after checking their transactions history that we have reviewed your recent transaction and tell about the backend process to verify and initiate a refund if it is possible</description>
+            <developerName>instruction_4</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 4</masterLabel>
+            <sortOrder>8</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>Multilingual_Template_179ak000002pS9B</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Get_Financial_Account_Transactions_179ak000002pS9B</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>create_case_with_enhanced_data_179ak000002pS9B</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>Multilingual_Template_179ak000002pS9B</fullName>
+            <description>A flexible multilingual translation template that accepts user input text and a target language, detects the source language automatically, and returns the translated output in the specified target language along with the detected source language.</description>
+            <developerName>Multilingual_Template_179ak000002pS9B</developerName>
+            <invocationTarget>Multilingual_Template</invocationTarget>
+            <invocationTargetType>generatePromptResponse</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Multilingual_Template</localDeveloperName>
+            <mappingAttributes>
+                <label>Input:Target_Language</label>
+                <name>input_Target_Language</name>
+                <parameterName>Input:Target_Language</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <masterLabel>Multilingual Template</masterLabel>
+            <source>Multilingual_Template</source>
+        </localActions>
+        <localActions>
+            <fullName>Get_Financial_Account_Transactions_179ak000002pS9B</fullName>
+            <description>this action retrieves the Transactions</description>
+            <developerName>Get_Financial_Account_Transactions_179ak000002pS9B</developerName>
+            <invocationTarget>Get_Financial_Account_Transactions</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Financial_Account_Transactions</localDeveloperName>
+            <mappingAttributes>
+                <label>messagingUserId</label>
+                <name>input_messagingUserId</name>
+                <parameterName>messagingUserId</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerEmail</label>
+                <name>output_customerEmail</name>
+                <parameterName>customerEmail</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerPhone</label>
+                <name>output_customerPhone</name>
+                <parameterName>customerPhone</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>stringOutput</label>
+                <name>output_stringOutput</name>
+                <parameterName>stringOutput</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <masterLabel>Get Financial Account Transactions</masterLabel>
+        </localActions>
+        <localActions>
+            <fullName>create_case_with_enhanced_data_179ak000002pS9B</fullName>
+            <description>This action creates a dispute transaction case.</description>
+            <developerName>create_case_with_enhanced_data_179ak000002pS9B</developerName>
+            <invocationTarget>create_case_with_enhanced_data</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>create_case_with_enhanced_data</localDeveloperName>
+            <mappingAttributes>
+                <label>messagingSessionID</label>
+                <name>input_messagingSessionID</name>
+                <parameterName>messagingSessionID</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>phone</label>
+                <name>input_phone</name>
+                <parameterName>phone</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <masterLabel>create case with enhanced data</masterLabel>
+        </localActions>
+        <localDeveloperName>Credit_Card_Inquiry</localDeveloperName>
+        <masterLabel>Credit Card Inquiry</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is only to manage the end-to-end credit card dispute process. This includes identifying relevant transactions, initiating dispute cases, collecting required details, processing user-submitted documents or images, providing real-time status updates, and escalating to a human agent when necessary. before replying anything to user we have to convert back into users language and send the converted output into user .</scope>
+    </localTopics>
+    <localTopics>
+        <fullName>OrderInquiries_16jak000001gqHl</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Handles questions related to a user’s order, order status, or order updates.</description>
+        <developerName>OrderInquiries_16jak000001gqHl</developerName>
+        <genAiPluginInstructions>
+            <description>When scheduling changes are requested, ask the customer for a date that they would like the delivery scheduled and look up available time slots.</description>
+            <developerName>Instruction1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction1</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If a package is lost, immediately escalate the issue to a live agent.</description>
+            <developerName>Instruction2</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction2</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Convert dates to YYYY-MM-DD for the customer, but do not request the customer to provide the dates in that format. Show dates in a user friendly way.</description>
+            <developerName>Instruction3</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction3</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If the customer is not known, always ask for their email address and get their Contact record before running any other actions.</description>
+            <developerName>Instruction4</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction4</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Use the Answer Questions with Knowledge action for answering general order questions.</description>
+            <developerName>Instruction5</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction5</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Acknowledge and validate user concerns with empathy and professionalism.</description>
+            <developerName>Instruction6</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction6</masterLabel>
+            <sortOrder>5</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If an order&apos;s status is delivered, deny cancellation of the order.</description>
+            <developerName>Instruction7</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction7</masterLabel>
+            <sortOrder>6</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>GetOrdersByContact_179ak000002gRfR</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>CancelOrder_179ak000002gRfR</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>IdentifyCustomerByEmail_179ak000002gRfR</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>GetOrderByOrderNumber_179ak000002gRfR</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>AnswerQuestionsWithKnowledge_179ak000002gRfR</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>AnswerQuestionsWithKnowledge_179ak000002gRfR</fullName>
+            <description>Answers questions about company policies and procedures, troubleshooting steps, or product information. For example: “What is your return policy?” “How do I fix an issue?” or “What features does a product have?”</description>
+            <developerName>AnswerQuestionsWithKnowledge_179ak000002gRfR</developerName>
+            <invocationTarget>streamKnowledgeSearch</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>AnswerQuestionsWithKnowledge</localDeveloperName>
+            <masterLabel>Answer Questions with Knowledge</masterLabel>
+            <progressIndicatorMessage>Getting answers</progressIndicatorMessage>
+            <source>EmployeeCopilot__AnswerQuestionsWithKnowledge</source>
+        </localActions>
+        <localActions>
+            <fullName>GetOrderByOrderNumber_179ak000002gRfR</fullName>
+            <description>Returns the order information associated with a given contact ID and order number.</description>
+            <developerName>GetOrderByOrderNumber_179ak000002gRfR</developerName>
+            <invocationTarget>SvcCopilotTmpl__GetOrderByOrderNumber</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>GetOrderByOrderNumber</localDeveloperName>
+            <masterLabel>Get Order By Order Number</masterLabel>
+            <source>SvcCopilotTmpl__GetOrderByOrderNumber</source>
+        </localActions>
+        <localActions>
+            <fullName>IdentifyCustomerByEmail_179ak000002gRfR</fullName>
+            <description>Identify a customer by their email address and return their contact record.</description>
+            <developerName>IdentifyCustomerByEmail_179ak000002gRfR</developerName>
+            <invocationTarget>SvcCopilotTmpl__IdentifyCustomer</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>IdentifyCustomerByEmail</localDeveloperName>
+            <masterLabel>Identify Customer By Email</masterLabel>
+            <source>SvcCopilotTmpl__IdentifyCustomerByEmail</source>
+        </localActions>
+        <localActions>
+            <fullName>CancelOrder_179ak000002gRfR</fullName>
+            <description>Cancels a customer’s order.</description>
+            <developerName>CancelOrder_179ak000002gRfR</developerName>
+            <invocationTarget>SvcCopilotTmpl__CancelOrder</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>true</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>CancelOrder</localDeveloperName>
+            <masterLabel>Cancel Order</masterLabel>
+            <source>SvcCopilotTmpl__CancelOrder</source>
+        </localActions>
+        <localActions>
+            <fullName>GetOrdersByContact_179ak000002gRfR</fullName>
+            <description>Returns a list of orders associated with a given contact record.</description>
+            <developerName>GetOrdersByContact_179ak000002gRfR</developerName>
+            <invocationTarget>SvcCopilotTmpl__GetOrdersByContact</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>GetOrdersByContact</localDeveloperName>
+            <masterLabel>Get Orders By Contact</masterLabel>
+            <source>SvcCopilotTmpl__GetOrdersByContact</source>
+        </localActions>
+        <localDeveloperName>OrderInquiries</localDeveloperName>
+        <masterLabel>Order Inquiries</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is to answer general questions about orders, get order details, and cancel orders.</scope>
+        <source>SvcCopilotTmpl__OrderInquiries</source>
+    </localTopics>
+    <localTopics>
+        <fullName>Loan_EMI_Restructuring_16jak000001gqHl</fullName>
+        <canEscalate>false</canEscalate>
+        <description>This subagent handles customer requests related to reducing EMI, restructuring loan terms, or seeking payment relief options. It is triggered when users ask about lowering EMI, extending loan tenure, requesting a moratorium, or facing financial difficulty. It supports multilingual queries.</description>
+        <developerName>Loan_EMI_Restructuring_16jak000001gqHl</developerName>
+        <genAiPluginInstructions>
+            <description>first we have to convert the non english text to english then we will Identify user intent related to EMI reduction, loan restructuring, or financial hardship.</description>
+            <developerName>instructions_0_1776764304093</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776764304093</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Retrieve loan details (EMI, tenure, outstanding balance) from Financial Services Cloud.</description>
+            <developerName>instructions_0_1776765013094</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776765013094</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>we will ask user how much time to extend your tenure ?? like anythign 3 or 4 options and the last options is custom (month)</description>
+            <developerName>instructions_0_1776765450233</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776765450233</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Generate and present eligible restructuring options (tenure extension or moratorium) with clear impact on EMI, tenure, and total interest.</description>
+            <developerName>instructions_0_1776771611241</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776771611241</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Capture the user’s selection, confirm via OTP on phone , create a restructuring request record, and enable status tracking using Agentforce.</description>
+            <developerName>instructions_0_1776772667514</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776772667514</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>respond in users language always do not hallucinate for example : user says &quot;ମୋର ବର୍ତ୍ତମାନର ଋଣର ସୁଧ ହ୍ରାସ କରିବା ସମ୍ଭବ କି?&quot;
+You have to respond in same language. It is very important instruction</description>
+            <developerName>instructions_0_1776858003831</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776858003831</masterLabel>
+            <sortOrder>5</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>We will help user to solve their problem regarding the loan , emi or need proofs to update the loan status or something to it.</description>
+            <developerName>instructions_0_1777369805005</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777369805005</masterLabel>
+            <sortOrder>6</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Once you have BOTH the recordId AND the extendTerm, you MUST call 
+&quot;Calculate Extended Loan EMI&quot; with:
+  - recordId = the Id field from Step 2
+  - extendTerm = users number</description>
+            <developerName>instructions_0_1777370631283</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777370631283</masterLabel>
+            <sortOrder>7</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>before updating the record we have to reverify the user with the otp or the credentials then update the record</description>
+            <developerName>instructions_0_1777370922629</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777370922629</masterLabel>
+            <sortOrder>8</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Before Giving any information to the user at first we have to verify users with an otp</description>
+            <developerName>instructions_0_1777375382205</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777375382205</masterLabel>
+            <sortOrder>9</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>In the verification process we have to check the whether otp is same or not if not same then tell user to try again or do not share any info</description>
+            <developerName>instructions_0_1777440335132</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777440335132</masterLabel>
+            <sortOrder>10</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Do not share credentials or OTP with the end user at any cost this is so important instructions for security reasons</description>
+            <developerName>instructions_0_1777618246676</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777618246676</masterLabel>
+            <sortOrder>11</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>before updating any record tell user that their tenure Query them that we have sended the application to the manager or something team will reach out to you shortly. and reach out to the user instantly then calculate their tenure then update the record</description>
+            <developerName>instructions_1_1776858003831</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_1_1776858003831</masterLabel>
+            <sortOrder>12</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Pass as it is value if user says for 12 months then pass the 12 months to the calculate action it is important</description>
+            <developerName>instructions_0_1777623483506</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777623483506</masterLabel>
+            <sortOrder>13</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>Multilingual_Template_179ak000002q21N</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Update_Financial_Account_Loan_Status_179ak000002q21N</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Get_Financial_Account_Loan_179ak000002q21N</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Send_Verification_Code_179ak000002q21N</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Calculate_Loan_Details_179ak000002q21N</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>Get_Financial_Account_Loan_179ak000002q21N</fullName>
+            <description>It fetches all the information regarding loan of the user</description>
+            <developerName>Get_Financial_Account_Loan_179ak000002q21N</developerName>
+            <invocationTarget>Get_Financial_Account_Loan</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Financial_Account_Loan</localDeveloperName>
+            <mappingAttributes>
+                <label>endUserID</label>
+                <name>input_endUserID</name>
+                <parameterName>endUserID</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerPhone</label>
+                <name>output_customerPhone</name>
+                <parameterName>customerPhone</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerEmail</label>
+                <name>output_customerEmail</name>
+                <parameterName>customerEmail</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <masterLabel>Get Financial Account Loan</masterLabel>
+        </localActions>
+        <localActions>
+            <fullName>Multilingual_Template_179ak000002q21N</fullName>
+            <description>A flexible multilingual translation template that accepts user input text and a target language, detects the source language automatically, and returns the translated output in the specified target language along with the detected source language.</description>
+            <developerName>Multilingual_Template_179ak000002q21N</developerName>
+            <invocationTarget>Multilingual_Template</invocationTarget>
+            <invocationTargetType>generatePromptResponse</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Multilingual_Template</localDeveloperName>
+            <masterLabel>Multilingual Template</masterLabel>
+            <source>Multilingual_Template</source>
+        </localActions>
+        <localActions>
+            <fullName>Update_Financial_Account_Loan_Status_179ak000002q21N</fullName>
+            <description>This flow runs to update the loan record according to the new calculated tenure</description>
+            <developerName>Update_Financial_Account_Loan_Status_179ak000002q21N</developerName>
+            <invocationTarget>Update_Financial_Account_Loan_Status</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Update_Financial_Account_Loan_Status</localDeveloperName>
+            <mappingAttributes>
+                <label>isVerified</label>
+                <name>input_isVerified</name>
+                <parameterName>isVerified</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>amountDue</label>
+                <name>input_amountDue</name>
+                <parameterName>amountDue</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>term</label>
+                <name>input_term</name>
+                <parameterName>term</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <masterLabel>Update Financial Account Loan Status</masterLabel>
+        </localActions>
+        <localActions>
+            <fullName>Send_Verification_Code_179ak000002q21N</fullName>
+            <description>This Action sends the verification code to the user</description>
+            <developerName>Send_Verification_Code_179ak000002q21N</developerName>
+            <invocationTarget>Send_Verification_Code</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Send_Verification_Code</localDeveloperName>
+            <mappingAttributes>
+                <label>customerEmail</label>
+                <name>output_customerEmail</name>
+                <parameterName>customerEmail</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>authenticationKey</label>
+                <name>output_authenticationKey</name>
+                <parameterName>authenticationKey</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>messagingUserId</label>
+                <name>input_messagingUserId</name>
+                <parameterName>messagingUserId</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerPhone</label>
+                <name>output_customerPhone</name>
+                <parameterName>customerPhone</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <masterLabel>Send Verification Code</masterLabel>
+        </localActions>
+        <localActions>
+            <fullName>Calculate_Loan_Details_179ak000002q21N</fullName>
+            <description>This flow calculates the loan according to the extended loan tenure</description>
+            <developerName>Calculate_Loan_Details_179ak000002q21N</developerName>
+            <invocationTarget>Calculate_Loan_Details</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Calculate_Loan_Details</localDeveloperName>
+            <mappingAttributes>
+                <label>Phone</label>
+                <name>input_Phone</name>
+                <parameterName>Phone</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <masterLabel>Calculate Loan Details</masterLabel>
+        </localActions>
+        <localDeveloperName>Loan_EMI_Restructuring</localDeveloperName>
+        <masterLabel>Loan &amp; EMI Restructuring</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is only to assist customers with restructuring their existing loan by analyzing their loan details, presenting eligible options (tenure extension or moratorium), and completing the request through secure OTP confirmation. You must not handle unrelated banking queries such as balance checks, card disputes, or new loan applications.
+You have to reply only in users language
+Your job is to check the proofs of the extension (like recipts or something ) of tenure before updating the record then before updating we will authenticate the user by otp then update the record .
+Do not share credentials or OTP with the end user at any cost
+Your aim is to maintain the security between the end user.</scope>
+    </localTopics>
+    <masterLabel>Agentforce Service Agent</masterLabel>
+    <plannerActions>
+        <fullName>AnswerQuestionsWithKnowledge_16jak000001gqHl</fullName>
+        <description>Answers questions about company policies and procedures, troubleshooting steps, or product information. For example: “What is your return policy?” “How do I fix an issue?” or “What features does a product have?”</description>
+        <developerName>AnswerQuestionsWithKnowledge_16jak000001gqHl</developerName>
+        <invocationTarget>streamKnowledgeSearch</invocationTarget>
+        <invocationTargetType>standardInvocableAction</invocationTargetType>
+        <isConfirmationRequired>false</isConfirmationRequired>
+        <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+        <localDeveloperName>AnswerQuestionsWithKnowledge</localDeveloperName>
+        <masterLabel>Answer Questions with Knowledge</masterLabel>
+        <progressIndicatorMessage>Getting answers</progressIndicatorMessage>
+        <source>EmployeeCopilot__AnswerQuestionsWithKnowledge</source>
+    </plannerActions>
+    <plannerSurfaces>
+        <adaptiveResponseAllowed>true</adaptiveResponseAllowed>
+        <callRecordingAllowed>false</callRecordingAllowed>
+        <surface>SurfaceAction__CustomerWebClient</surface>
+        <surfaceType>CustomerWebClient</surfaceType>
+    </plannerSurfaces>
+    <plannerSurfaces>
+        <adaptiveResponseAllowed>true</adaptiveResponseAllowed>
+        <callRecordingAllowed>false</callRecordingAllowed>
+        <surface>SurfaceAction__Messaging</surface>
+        <surfaceType>Messaging</surfaceType>
+    </plannerSurfaces>
+    <plannerType>AiCopilot__ReAct</plannerType>
+    <ruleExpressionAssignments>
+        <ruleExpressionName>Verified_User</ruleExpressionName>
+        <targetName>OrderInquiries_16jak000001gqHl</targetName>
+        <targetType>Plugin</targetType>
+    </ruleExpressionAssignments>
+    <ruleExpressions>
+        <conditions>
+            <leftOperand>isVerified</leftOperand>
+            <leftOperandType>Variable</leftOperandType>
+            <operator>equal</operator>
+            <rightOperandValue>true</rightOperandValue>
+        </conditions>
+        <expression>Verified_User</expression>
+        <expressionLabel>Verified User</expressionLabel>
+        <expressionName>Verified_User</expressionName>
+        <expressionType>sel</expressionType>
+    </ruleExpressions>
+</GenAiPlannerBundle>

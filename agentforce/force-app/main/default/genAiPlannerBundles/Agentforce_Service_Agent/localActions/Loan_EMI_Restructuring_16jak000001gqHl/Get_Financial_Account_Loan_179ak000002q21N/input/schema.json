@@ -1,0 +1,14 @@
+{
+  "required" : [ "endUserID" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "endUserID" : {
+      "title" : "endUserID",
+      "description" : "endUserID",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

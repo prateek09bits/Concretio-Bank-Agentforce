@@ -1,0 +1,21 @@
+{
+  "required" : [ "Input:Input_Text", "Input:Target_Language" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "Input:Input_Text" : {
+      "title" : "Input Text",
+      "description" : "Input Text\n",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "Input:Target_Language" : {
+      "title" : "Target Language",
+      "description" : "target language ",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

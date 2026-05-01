@@ -1,0 +1,14 @@
+{
+  "required" : [ "messagingUserId" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "messagingUserId" : {
+      "title" : "messagingUserId",
+      "description" : "messagingUserId",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

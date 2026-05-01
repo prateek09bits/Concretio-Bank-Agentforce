@@ -1,0 +1,20 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "Phone" : {
+      "title" : "Phone",
+      "description" : "Phone",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "term" : {
+      "title" : "term",
+      "description" : "term examples : pass the as it is value dont add or change anything in user value\nif user gives 12 months then pass 12 months to it \nIf user gives 1 year then convert year by month then pass 12 for that",
+      "lightning:type" : "lightning__numberType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}
