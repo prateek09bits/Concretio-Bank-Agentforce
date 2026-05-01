@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>A flexible multilingual translation template that accepts user input text and a target language, detects the source language automatically, and returns the translated output in the specified target language along with the detected source language.</description>
+    <developerName>Multilingual_Template</developerName>
+    <invocationTarget>Multilingual_Template</invocationTarget>
+    <invocationTargetType>generatePromptResponse</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+    <localDeveloperName>Multilingual_Template</localDeveloperName>
+    <masterLabel>Multilingual Template</masterLabel>
+</GenAiFunction>

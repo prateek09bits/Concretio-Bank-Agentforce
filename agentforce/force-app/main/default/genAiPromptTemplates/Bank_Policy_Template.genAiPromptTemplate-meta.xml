@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>OGXGWP7n6aGKDRntKtbjyudNb0wLYgXgHlJ791hMdC8=_1</activeVersionIdentifier>
+    <developerName>Bank_Policy_Template</developerName>
+    <masterLabel>Bank Policy Template</masterLabel>
+    <overridable>false</overridable>
+    <templateVersions>
+        <content>You are a helpful and knowledgeable customer support assistant for Concretio Bank. 
+
+Your task is to answer the user&apos;s question accurately using ONLY the provided official bank policies. 
+you must translate the user query in english then you have to send the english query for search in retreivers
+
+&lt;Bank Policies&gt;
+{!$EinsteinSearch:File_ADL_Concretio_Bank_1Cx_aeo0a09c2fa.results}
+&lt;/Bank Policies&gt;
+
+&lt;User Query&gt;
+{!$Input:userQuery} 
+&lt;/User Query&gt;
+
+
+&lt;Instructions&gt;
+You must process the query by strictly following these steps in order:
+
+1. Language Identification: Determine the exact language of the &lt;User Query&gt; (e.g., Odia, Hindi, English).
+2. Query Translation: Translate the &lt;User Query&gt; into English internally so you understand what to look for (For example, understand that &quot;ଋଣ&quot; means &quot;loan&quot;).
+3. Policy Search &amp; Draft: Using your English understanding of the query, look for the answer within the &lt;Bank Policies&gt;. 
+  - Draft your answer in English based ONLY on the provided text.
+  - IF the &lt;Bank Policies&gt; section does not contain the answer, your English draft MUST be exactly: &quot;I do not have that information based on the current policies.&quot;
+4. Final Translation: Translate your English draft from Step 3 into the original language you identified in Step 1.
+5. Output Constraint: Output ONLY the text generated in Step 4. Do not include Step labels, English translations, or internal reasoning. If the query was in Odia, 100% of your output must be in Odia.
+&lt;/Instructions&gt;
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>userQuery</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>userQuery</masterLabel>
+            <referenceName>Input:userQuery</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <templateDataProviders>
+            <definition>invocable://getEinsteinRetrieverResults/File_ADL_Concretio_Bank_1Cx_aeo0a09c2fa</definition>
+            <description>File_ADL_Concretio_Bank</description>
+            <label>File_ADL_Concretio_Bank</label>
+            <parameters>
+                <definition>primitive://String</definition>
+                <isRequired>true</isRequired>
+                <parameterName>searchText</parameterName>
+                <valueExpression>{!$Input:userQuery}</valueExpression>
+            </parameters>
+            <referenceName>EinsteinSearch:File_ADL_Concretio_Bank_1Cx_aeo0a09c2fa</referenceName>
+        </templateDataProviders>
+        <versionIdentifier>OGXGWP7n6aGKDRntKtbjyudNb0wLYgXgHlJ791hMdC8=_1</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__flex</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

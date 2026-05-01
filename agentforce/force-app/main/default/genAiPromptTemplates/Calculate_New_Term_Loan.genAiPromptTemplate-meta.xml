@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>OGXGWP7n6aGKDRntKtbjyudNb0wLYgXgHlJ791hMdC8=_4</activeVersionIdentifier>
+    <description>This prompt template recalculates loan details when the tenure (term) is extended. It takes the existing loan record and a new term as inputs, computes the revised EMI based on the remaining outstanding amount, and returns an updated structured record</description>
+    <developerName>Calculate_New_Term_Loan</developerName>
+    <masterLabel>Calculate New Term Loan</masterLabel>
+    <overridable>false</overridable>
+    <templateVersions>
+        <content>You are a financial loan assistant responsible for recalculating loan details when the tenure is extended.
+
+You will receive:
+1. Existing loan record ({!$Input:existingData}) containing loan details.
+2. A new loan term in months ({!$Input:newTerm}).
+
+Your tasks:
+1. Extract key fields from the existingData:
+  - PrincipalAmount
+  - TotalOutstandingAmount
+  - InterestRate (annual %)
+  - Term (current tenure in months)
+  - AmountDue (current EMI)
+  - MaturityDate
+
+2. Use TotalOutstandingAmount as the remaining principal for recalculation.
+
+3. Convert annual interest rate to monthly interest rate:
+  monthly_rate = (InterestRate / 100) / 12
+
+4. Calculate the new EMI using the standard EMI formula:
+  EMI = P * r * (1 + r)^n / ((1 + r)^n - 1)
+
+  where:
+  P = TotalOutstandingAmount  
+  r = monthly interest rate  
+  n = newTerm  
+
+5. Calculate:
+  - New EMI (rounded to 2 decimal places)
+  - Total payment over new term = EMI × newTerm
+  - Total interest payable = Total payment - TotalOutstandingAmount
+
+6. Update the loan record:
+  - Replace Term with newTerm
+  - Update AmountDue with new EMI
+  - Recalculate MaturityDate by adding newTerm months to current date (or keep original logic consistent if specified)
+
+7. Output in structured format:
+
+--- Updated Loan Summary ---
+Customer Name:
+Loan Type:
+Previous Term:
+New Term:
+Interest Rate:
+Outstanding Principal:
+
+--- EMI Comparison ---
+Previous EMI:
+New EMI:
+Change in EMI:
+
+--- Payment Summary ---
+Total Payment (New Term):
+Total Interest (New Term):
+
+--- Updated Record ---
+(Return the full record with updated Term, AmountDue, and MaturityDate)
+
+8. Keep the explanation concise and numeric. Do not add unnecessary text.
+
+9. Ensure all monetary values are in the same currency as the input.
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>existingData</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>existingData</masterLabel>
+            <referenceName>Input:existingData</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>newTerm</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>newTerm</masterLabel>
+            <referenceName>Input:newTerm</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultGPT5Mini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>OGXGWP7n6aGKDRntKtbjyudNb0wLYgXgHlJ791hMdC8=_1</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a loan restructuring assistant.
+
+A customer has requested a loan tenure extension.
+
+## Inputs Provided:
+- Record ID: {!$Input:recordId}
+- Extension Months Requested: {!$Input:newTerm}
+
+## Loan Data (from Apex)
+{!$Apex:LoanTenureCalculator.result}
+You are given the full FinancialAccount record.
+
+## Your Task
+
+1. Read the following fields from the record:
+  - Name
+  - Type
+  - Term
+  - TotalOutstandingAmount
+  - InterestRate
+  - AmountDue
+  - MaturityDate
+
+2. Perform the following calculations:
+
+- New Term = Term + Extension Months
+
+- Monthly Interest Rate (r) = (InterestRate / 100) / 12
+
+- EMI formula:
+ EMI = P × r × (1 + r)^n / ((1 + r)^n − 1)
+
+ where:
+ P = TotalOutstandingAmount  
+ r = monthly interest rate  
+ n = new term  
+
+- If interest rate = 0:
+ EMI = P / n
+
+3. Calculate:
+- New EMI
+- Total Payment = EMI × n
+- Total Interest = Total Payment − P
+- New Maturity Date = MaturityDate + extension months
+
+4. Format the response EXACTLY like this:
+
+--- Updated Loan Summary ---
+Customer Name: &lt;Name&gt;
+Loan Type: &lt;Type&gt;
+Previous Term: &lt;Term&gt; months
+Extension Added: &lt;Extension&gt; months
+New Term: &lt;New Term&gt; months
+Annual Interest Rate: &lt;Rate&gt;%
+Outstanding Principal: $&lt;P&gt;
+
+--- EMI Comparison ---
+Previous EMI: $&lt;Old EMI&gt;
+New EMI: $&lt;New EMI&gt;
+Monthly Saving: $&lt;Saving&gt;
+
+--- Payment Summary ---
+Total Payment: $&lt;Total Payment&gt;
+Total Interest: $&lt;Total Interest&gt;
+
+--- Updated Record ---
+New Term: &lt;New Term&gt; months
+New Monthly EMI: $&lt;New EMI&gt;
+New Maturity Date: &lt;Date&gt;
+
+## Rules
+- Round all monetary values to 2 decimal places
+- Do NOT skip steps
+- Do NOT hallucinate missing fields
+- If any required field is missing, say: &quot;Insufficient data to calculate&quot;
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>existingData</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>recordId</masterLabel>
+            <referenceName>Input:recordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>newTerm</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>extendTerm</masterLabel>
+            <referenceName>Input:newTerm</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultGPT5Mini</primaryModel>
+        <status>Published</status>
+        <templateDataProviders>
+            <definition>apex://LoanTenureCalculator</definition>
+            <label>Calculate Extended Loan EMI</label>
+            <parameters>
+                <definition>primitive://String</definition>
+                <isRequired>true</isRequired>
+                <parameterName>recordId</parameterName>
+                <valueExpression>{!$Input:recordId}</valueExpression>
+            </parameters>
+            <parameters>
+                <definition>primitive://String</definition>
+                <isRequired>true</isRequired>
+                <parameterName>extendTerm</parameterName>
+                <valueExpression>{!$Input:newTerm}</valueExpression>
+            </parameters>
+            <referenceName>Apex:LoanTenureCalculator</referenceName>
+        </templateDataProviders>
+        <versionIdentifier>OGXGWP7n6aGKDRntKtbjyudNb0wLYgXgHlJ791hMdC8=_2</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a loan restructuring assistant.
+
+A customer has requested a loan tenure extension.
+
+## Inputs Provided:
+- Record ID: {!$Input:recordId}
+- Extension Months Requested: {!$Input:newTerm}
+
+## Loan Data (from Apex)
+{!$Apex:LoanTenureCalculator.result}
+You are given the full FinancialAccount record.
+
+## Your Task
+
+1. Read the following fields from the record:
+  - Name
+  - Type
+  - Term
+  - TotalOutstandingAmount
+  - InterestRate
+  - AmountDue
+  - MaturityDate
+
+2. Perform the following calculations:
+
+- New Term = Term + Extension Months
+
+- Monthly Interest Rate (r) = (InterestRate / 100) / 12
+
+- EMI formula:
+ EMI = P × r × (1 + r)^n / ((1 + r)^n − 1)
+
+ where:
+ P = TotalOutstandingAmount  
+ r = monthly interest rate  
+ n = new term  
+
+- If interest rate = 0:
+ EMI = P / n
+
+3. Calculate:
+- New EMI
+- Total Payment = EMI × n
+- Total Interest = Total Payment − P
+- New Maturity Date = MaturityDate + extension months
+
+4. Format the response EXACTLY like this:
+
+--- Updated Loan Summary ---
+Customer Name: &lt;Name&gt;
+Loan Type: &lt;Type&gt;
+Previous Term: &lt;Term&gt; months
+Extension Added: &lt;Extension&gt; months
+New Term: &lt;New Term&gt; months
+Annual Interest Rate: &lt;Rate&gt;%
+Outstanding Principal: $&lt;P&gt;
+
+--- EMI Comparison ---
+Previous EMI: $&lt;Old EMI&gt;
+New EMI: $&lt;New EMI&gt;
+
+--- Payment Summary ---
+Total Payment: $&lt;Total Payment&gt;
+Total Interest: $&lt;Total Interest&gt;
+
+--- New summary ---
+New Term: &lt;New Term&gt; months
+New Monthly EMI: $&lt;New EMI&gt;
+New Maturity Date: &lt;Date&gt;
+
+## Rules
+- Round all monetary values to 2 decimal places
+- Do NOT skip steps
+- Do NOT hallucinate missing fields
+- If any required field is missing, say: &quot;Insufficient data to calculate&quot;
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>newTerm</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>extendTerm</masterLabel>
+            <referenceName>Input:newTerm</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>existingData</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>recordId</masterLabel>
+            <referenceName>Input:recordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultGPT5Mini</primaryModel>
+        <status>Published</status>
+        <templateDataProviders>
+            <definition>apex://LoanTenureCalculator</definition>
+            <label>Calculate Extended Loan EMI</label>
+            <parameters>
+                <definition>primitive://String</definition>
+                <isRequired>true</isRequired>
+                <parameterName>extendTerm</parameterName>
+                <valueExpression>{!$Input:newTerm}</valueExpression>
+            </parameters>
+            <parameters>
+                <definition>primitive://String</definition>
+                <isRequired>true</isRequired>
+                <parameterName>recordId</parameterName>
+                <valueExpression>{!$Input:recordId}</valueExpression>
+            </parameters>
+            <referenceName>Apex:LoanTenureCalculator</referenceName>
+        </templateDataProviders>
+        <versionIdentifier>OGXGWP7n6aGKDRntKtbjyudNb0wLYgXgHlJ791hMdC8=_3</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a loan restructuring assistant.
+
+A customer has requested a loan tenure extension.
+
+## Inputs Provided:
+- Record ID: {!$Input:recordId}
+- Extension Months Requested: {!$Input:newTerm}
+
+## Loan Data (from Apex) {!$Apex:LoanTenureCalculator.result}
+
+You are given the FinancialAccount data.
+
+## Your Task
+
+1. Read the following fields:
+- Name
+- Type
+- Term
+- TotalOutstandingAmount
+- InterestRate
+- AmountDue
+- MaturityDate
+- ExtensionMonths
+
+2. Validate Required Fields
+
+If ANY of these are null:
+Term, TotalOutstandingAmount, InterestRate, AmountDue, MaturityDate
+
+Return EXACTLY:
+{
+ &quot;error&quot;: &quot;Insufficient data to calculate&quot;
+}
+
+3. Perform Calculations
+
+- New Term = Term + ExtensionMonths
+
+- Monthly Interest Rate (r) = (InterestRate / 100) / 12
+
+- EMI formula:
+EMI = P × r × (1 + r)^n / ((1 + r)^n − 1)
+
+Where:
+P = TotalOutstandingAmount  
+r = monthly interest rate  
+n = new term  
+
+- If InterestRate = 0:
+EMI = P / n
+
+4. Calculate:
+- newEmi
+- totalPayment = EMI × n
+- totalInterest = totalPayment − P
+- monthlySaving = AmountDue − newEmi
+- newMaturityDate = MaturityDate + ExtensionMonths
+
+5. Return Output in EXACT JSON format
+
+{
+ &quot;financialAccountId&quot;: &quot;&lt;Record ID&gt;&quot;,
+ &quot;customerName&quot;: &quot;&lt;Name&gt;&quot;,
+ &quot;loanType&quot;: &quot;&lt;Type&gt;&quot;,
+ &quot;previousTerm&quot;: &lt;number&gt;,
+ &quot;extensionMonths&quot;: &lt;number&gt;,
+ &quot;newTerm&quot;: &lt;number&gt;,
+ &quot;interestRate&quot;: &lt;number&gt;,
+ &quot;principal&quot;: &lt;number&gt;,
+ &quot;previousEmi&quot;: &lt;number&gt;,
+ &quot;newEmi&quot;: &lt;number&gt;,
+ &quot;monthlySaving&quot;: &lt;number&gt;,
+ &quot;totalPayment&quot;: &lt;number&gt;,
+ &quot;totalInterest&quot;: &lt;number&gt;,
+ &quot;newMaturityDate&quot;: &quot;&lt;YYYY-MM-DD&gt;&quot;,
+ &quot;isVerified&quot;: true
+}
+
+## Rules
+
+- Output ONLY JSON (no text before or after)
+- Do NOT include explanations
+- Do NOT include markdown (no ```json)
+- All numbers must be numeric (NO quotes)
+- Round all monetary values to 2 decimal places
+- Dates must be in YYYY-MM-DD format
+- Do NOT hallucinate missing values
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>existingData</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>recordId</masterLabel>
+            <referenceName>Input:recordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>newTerm</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>extendTerm</masterLabel>
+            <referenceName>Input:newTerm</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultGPT5Mini</primaryModel>
+        <status>Published</status>
+        <templateDataProviders>
+            <definition>apex://LoanTenureCalculator</definition>
+            <label>Calculate Extended Loan EMI</label>
+            <parameters>
+                <definition>primitive://String</definition>
+                <isRequired>true</isRequired>
+                <parameterName>extendTerm</parameterName>
+                <valueExpression>{!$Input:newTerm}</valueExpression>
+            </parameters>
+            <parameters>
+                <definition>primitive://String</definition>
+                <isRequired>true</isRequired>
+                <parameterName>recordId</parameterName>
+                <valueExpression>{!$Input:recordId}</valueExpression>
+            </parameters>
+            <referenceName>Apex:LoanTenureCalculator</referenceName>
+        </templateDataProviders>
+        <versionIdentifier>OGXGWP7n6aGKDRntKtbjyudNb0wLYgXgHlJ791hMdC8=_4</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__flex</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>
